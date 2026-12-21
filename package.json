@@ -1,9 +1,9 @@
 {
   "name": "zero-hour",
-  "version": "2.0.3",
-  "description": "Tiny countdown Web Component. Registers <countdown-timer> that renders a configurable DD:HH:MM:SS countdown to a target date/time (optional UTC offset) and fires a done event at zero.",
+  "version": "2.0.4",
+  "description": "Customizable countdown timer Web Component with sprite-based digits and UTC offset support.",
   "type": "module",
-  "author": "Maxim <m@nilmuse.com>",
+  "author": "Max Gordeev <m@nilmuse.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -75,28 +75,14 @@
     "typescript": "6.0.3"
   },
   "keywords": [
-    "typescript",
-    "frontend",
-    "library",
     "countdown",
+    "countdown-timer",
     "countdown timer",
+    "countdown-clock",
+    "date-countdown",
     "timer",
-    "web component",
     "web-component",
-    "custom elements",
     "custom-elements",
-    "shadow dom",
-    "shadow-dom",
-    "dom",
-    "ui",
-    "component",
-    "digital",
-    "sprite",
-    "date",
-    "time",
-    "utc",
-    "accessibility",
-    "a11y",
-    "zero-hour"
+    "sprite"
   ]
 }
