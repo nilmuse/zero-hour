@@ -1,9 +1,9 @@
 {
   "name": "zero-hour",
-  "version": "2.0.4",
+  "version": "2.0.5",
   "description": "Customizable countdown timer Web Component with sprite-based digits and UTC offset support.",
   "type": "module",
-  "author": "Max Gordeev <m@nilmuse.com>",
+  "author": "Max Efremov <m@nilmuse.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
